@@ -46,7 +46,7 @@ LCD displej korišćen u projektu posmatra se kao spoljašnji HD44780 kompatibil
 
 \## Program installation instructions:
 
-&#x20;  https://www.youtube.com/watch?v=qVyKWwKMijI
+YouTube:  https://www.youtube.com/watch?v=qVyKWwKMijI
 
 
 
